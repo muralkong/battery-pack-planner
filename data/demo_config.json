@@ -1,0 +1,17 @@
+{
+  "cell_nominal_v": 3.2,
+  "cell_capacity_ah": 30.0,
+  "cell_min_v": 2.5,
+  "cell_max_v": 3.65,
+  "cell_max_discharge_a": 10.0,
+  "target_nominal_v": 12.8,
+  "system_min_v": 10.0,
+  "system_max_v": 14.6,
+  "load_w": 20.0,
+  "target_hours": 12.0,
+  "usable_dod": 0.8,
+  "output_efficiency": 0.95,
+  "design_margin": 1.0,
+  "series": null,
+  "parallel": null
+}

@@ -69,3 +69,9 @@ python -m unittest discover -s tests -v
 - `tests/test_app.py`: 계산 및 입력 검증
 
 라이선스와 작성자 표기는 공개할 저장소 소유자가 결정할 수 있도록 별도 지정하지 않았습니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/battery-pack-planner/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/battery-pack-planner/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `battery-pack-planner-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.

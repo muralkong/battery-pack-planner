@@ -1,0 +1,4 @@
+﻿series,parallel,cell_count,nominal_voltage_v,min_voltage_v,max_voltage_v,capacity_ah,nominal_energy_wh,usable_output_energy_wh,required_output_energy_wh,expected_runtime_h,worst_case_pack_current_a,worst_case_cell_current_a,voltage_compatible,energy_sufficient,current_sufficient,meets_all_constraints
+4,1,4,12.8,10.0,14.6,30.0,384.0,291.84000000000003,240.0,14.592000000000002,2.1052631578947367,2.1052631578947367,True,True,True,True
+4,2,8,12.8,10.0,14.6,60.0,768.0,583.6800000000001,240.0,29.184000000000005,2.1052631578947367,1.0526315789473684,True,True,True,True
+4,3,12,12.8,10.0,14.6,90.0,1152.0,875.52,240.0,43.775999999999996,2.1052631578947367,0.7017543859649122,True,True,True,True
